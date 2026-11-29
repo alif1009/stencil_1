@@ -2,8 +2,6 @@
     "agents": [
         "claude_code",
         "codex",
-        "cursor",
-        "kiro",
         "opencode",
         "antigravity"
     ],
